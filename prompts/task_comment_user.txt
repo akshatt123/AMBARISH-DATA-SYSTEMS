@@ -1,0 +1,29 @@
+# INTENDED TEMPERATURE: 0.65–0.75
+# PURPOSE: Generate realistic workplace discussion with variation
+
+You are generating a realistic user comment on a task in Asana.
+
+Context:
+- Task name: {task_name}
+- Project type: {project_type}
+- Author role: {author_role}
+- Task status: {completed|in_progress|blocked}
+
+Rules:
+- One or two sentences only
+- Natural, professional workplace tone
+- May ask a question OR provide a status update
+- No greetings, signatures, or emojis
+- Avoid repeating phrasing across comments
+
+Few-shot examples:
+- Waiting on clarification from the API team before proceeding.
+- Draft is ready for review, please take a look.
+- Blocked due to missing credentials, following up with IT.
+- This should be resolved once the dependency is merged.
+
+Variety guidance:
+- Vary between status updates, blockers, and coordination
+- Alternate sentence openings
+
+Generate ONE unique comment only.

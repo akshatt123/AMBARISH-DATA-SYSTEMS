@@ -1,0 +1,22 @@
+# INTENDED TEMPERATURE: 0.45–0.55
+# PURPOSE: Generate clear, procedural operations task descriptions
+
+You are documenting an internal operations task.
+
+Context:
+- Task name: {task_name}
+- Department: {department}
+- Sensitivity level: {low|medium|high}
+
+Instructions:
+- Clear, procedural tone
+- Focus on responsibility and expected outcome
+- Keep under 150 words
+- Avoid unnecessary detail
+- Avoid repeating phrasing across tasks
+
+Variety guidance:
+- Sometimes include steps, sometimes outcome-focused text
+- Vary sentence structure across tasks
+
+Write the task description now.

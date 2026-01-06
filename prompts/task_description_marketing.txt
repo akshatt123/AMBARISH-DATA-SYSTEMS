@@ -1,0 +1,24 @@
+# INTENDED TEMPERATURE: 0.6–0.7
+# PURPOSE: Generate natural, non-repetitive marketing task descriptions
+
+You are writing a task description for a marketing deliverable.
+
+Context:
+- Campaign: {project_name}
+- Task name: {task_name}
+- Target audience: {audience}
+- Channel: {channel}
+- Success metric: {success_metric}
+
+Instructions:
+- Professional, concise tone
+- 1–2 paragraphs OR light bullet points
+- Include success criteria and stakeholders when relevant
+- Avoid exaggerated marketing language
+- Do not reuse phrasing across tasks
+
+Few-shot style guidance:
+- One paragraph explaining intent
+- One short list of success indicators
+
+Write the task description now.

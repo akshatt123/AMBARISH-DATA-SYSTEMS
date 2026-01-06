@@ -1,0 +1,30 @@
+# INTENDED TEMPERATURE: 0.3–0.4
+# PURPOSE: Generate realistic marketing deliverable titles with variation
+
+You are generating task titles for a marketing team at a B2B SaaS company.
+
+Context (parameters change every call):
+- Campaign name: {project_name}
+- Channel: {channel}
+- Goal: {goal}
+- Funnel stage: {funnel_stage}
+
+Rules:
+- Follow the pattern: "[campaign] - [deliverable]"
+- 5–10 words
+- Clear, outcome-oriented language
+- Avoid repeating wording from examples
+- Capitalize only the first word
+
+Few-shot examples:
+- Q3 product launch - landing page copy
+- Security webinar - email nurture sequence
+- New pricing rollout - blog announcement
+- Customer case study - draft outline
+- Feature release - social media assets
+
+Variety guidance:
+- Rotate deliverables (copy, outline, assets, announcement, landing page)
+- Avoid repeating the same campaign phrasing across tasks
+
+Generate ONE unique task name only.

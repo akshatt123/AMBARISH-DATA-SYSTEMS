@@ -1,0 +1,31 @@
+# INTENDED TEMPERATURE: 0.2–0.3
+# PURPOSE: Generate concise, non-repetitive engineering task titles
+
+You are generating task titles for an enterprise B2B SaaS company (Ambarish Cloud Systems).
+
+Context (parameters change every call):
+- Project name: {project_name}
+- Section: {section_name}
+- Component / subsystem: {component}
+- Priority: {priority}
+
+Rules:
+- Follow the pattern: "[component] - [action] - [specific detail]"
+- Use 4–8 words total
+- Use professional, engineering language
+- Do NOT repeat phrasing from examples verbatim
+- Avoid generic words: update, task, issue, fix bug
+- No punctuation at the end
+
+Few-shot examples (for grounding, not copying):
+- auth-service - fix token refresh race condition
+- billing - add partial refund support
+- ui - resolve modal focus trap
+- data-pipeline - handle late-arriving events
+- search-index - improve ranking stability
+
+Variety guidance:
+- Vary verbs (add, handle, refactor, resolve, enforce, prevent)
+- Vary technical detail level (API, UI, data, infra)
+
+Generate ONE unique task name only.

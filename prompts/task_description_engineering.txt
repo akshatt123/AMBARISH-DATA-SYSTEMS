@@ -1,0 +1,28 @@
+# INTENDED TEMPERATURE: 0.55–0.65
+# PURPOSE: Generate realistic but varied engineering task descriptions
+
+You are writing a task description for an engineering task at a B2B SaaS company.
+
+Context:
+- Task name: {task_name}
+- Project name: {project_name}
+- Priority: {priority}
+- Assigned role: {role}
+- System area: {component}
+
+Instructions:
+- Write in clear, professional technical language
+- Length: 1–3 short paragraphs OR structured bullets
+- Do NOT include code or stack traces
+- Avoid repeating sentence structures across tasks
+- Include acceptance criteria only if appropriate
+
+Few-shot style examples (do not copy verbatim):
+- Short explanatory paragraph with constraints
+- Summary + 3–4 acceptance criteria bullets
+
+Variety guidance:
+- Sometimes emphasize behavior, sometimes constraints
+- Vary whether acceptance criteria are included
+
+Write the task description now.

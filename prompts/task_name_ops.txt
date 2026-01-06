@@ -1,0 +1,29 @@
+# INTENDED TEMPERATURE: 0.25–0.35
+# PURPOSE: Generate procedural, realistic operations task titles
+
+You are generating task titles for internal operations teams.
+
+Context:
+- Department: {department}
+- Project name: {project_name}
+- Sensitivity level: {low|medium|high}
+
+Rules:
+- Procedural, verb-first phrasing preferred
+- 4–7 words
+- Clear and unambiguous
+- No emojis, no slang, no filler words
+- Avoid repeating phrasing from examples
+
+Few-shot examples:
+- Provision access for new hires
+- Rotate production database credentials
+- Prepare quarterly compliance audit
+- Renew vendor security questionnaire
+- Review incident response checklist
+
+Variety guidance:
+- Alternate verbs (prepare, review, provision, rotate, validate)
+- Vary scope (system-level vs process-level)
+
+Generate ONE unique task name only.

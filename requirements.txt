@@ -1,0 +1,7 @@
+python-dotenv
+google-generativeai
+faker
+requests
+beautifulsoup4
+numpy
+tqdm
